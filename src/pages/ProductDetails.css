@@ -1,0 +1,41 @@
+.product-page{
+  padding:60px;
+  background:#F5E6D3;
+  min-height:100vh;
+}
+
+.product-container{
+  display:flex;
+  gap:60px;
+  align-items:center;
+}
+
+.product-container img{
+  width:400px;
+  border-radius:20px;
+}
+
+.product-info{
+  max-width:500px;
+}
+
+.price{
+  color:#C65D3B;
+  font-size:24px;
+  font-weight:600;
+  margin:15px 0;
+}
+
+.description{
+  margin-bottom:25px;
+  color:#444;
+}
+
+.cart-btn{
+  padding:14px 26px;
+  border:none;
+  background:#C65D3B;
+  color:white;
+  border-radius:10px;
+  cursor:pointer;
+}
